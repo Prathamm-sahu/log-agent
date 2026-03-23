@@ -1,0 +1,13 @@
+{
+  "name": "simple-http-json-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal Node.js HTTP server with one POST endpoint",
+  "main": "server.js",
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
